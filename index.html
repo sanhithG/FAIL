@@ -1,0 +1,670 @@
+<title>APUSH Social Media Project</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A scroll-driven, cinematic recreation of five founders' Instagram feeds, 1754 to 1801, for an AP US History Unit 3 project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<script id="data" type="application/json">
+{
+  "meta": {
+    "titleLine1": "APUSH",
+    "titleLine2": "Social Media Project",
+    "author": "Sanhith Garudammagari",
+    "yearStart": 1754,
+    "yearEnd": 1801,
+    "footer": "Fictional account for APUSH. Posts and counts are imagined. Boxed quotes are real.",
+    "footerDebate": "Fictional posts for APUSH. Comments and counts are imagined. Boxed quotes are real.",
+    "heroMarquee": [
+      { "image": "decl", "alt": "Declaration of Independence, painting by John Trumbull" },
+      { "image": "christy", "alt": "Scene at the Signing of the Constitution of the United States, painting by Howard Chandler Christy" },
+      { "image": "lami", "alt": "Siege and surrender of the British army at Yorktown, 1781" },
+      { "image": "whiskey", "alt": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, painting attributed to Frederick Kemmelmeyer" },
+      { "image": "olive", "alt": "Olive Branch Petition manuscript, 1775" },
+      { "image": "banner", "alt": "1800 campaign banner with eagle and portrait of Thomas Jefferson" }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "gw",
+      "handle": "george.washington.irl",
+      "name": "George Washington",
+      "category": "General, Planter, 1st President",
+      "avatar": "gw.png",
+      "accent": "#14213D",
+      "bio": [
+        "Virginia planter 🌿 and slaveholder",
+        "Commander in Chief ⚔️ then President",
+        "Just wants to go home to Mount Vernon 🏡"
+      ],
+      "stats": { "posts": 1732, "followers": 3904276, "following": 13 },
+      "followedBy": ["ah", "tj", "bf"],
+      "highlights": ["Fort Mess", "The War", "Prez Era", "Mount V."],
+      "posts": [
+        {
+          "location": "Fort Necessity, Ohio Country",
+          "image": "join",
+          "fit": "contain",
+          "alt": "Join, or Die woodcut cartoon by Benjamin Franklin, 1754",
+          "likes": 1754,
+          "caption": "22 years old and I surrendered a fort I built myself. Lowkey helped start a world war with France. My bad 🙁 I beg leave to report this misfortune.",
+          "comment": { "handle": "bf", "text": "This is exactly why I said JOIN, or DIE." },
+          "date": "JULY 1754"
+        },
+        {
+          "location": "Outside Boston",
+          "image": "kingproc",
+          "fit": "contain",
+          "alt": "By the King, A Proclamation for Suppressing Rebellion and Sedition, 1775",
+          "likes": 48615,
+          "caption": "The King just declared us rebels. I took this army job two months ago. Great timing 🙄 We shall not shrink from it.",
+          "comment": { "handle": "bf", "text": "So much for asking him nicely." },
+          "date": "AUGUST 1775"
+        },
+        {
+          "location": "Yorktown, Virginia",
+          "repost": { "by": "tj" },
+          "image": "lami",
+          "fit": "cover",
+          "alt": "Siege and surrender of the British army at Yorktown, 1781",
+          "likes": 1017781,
+          "caption": "Cornwallis got boxed in by us and the French fleet. Britain is so cooked 🔥 Providence has smiled upon us.",
+          "comment": { "handle": "tj", "text": "The Declaration said it. You made it real." },
+          "date": "OCTOBER 19, 1781"
+        },
+        {
+          "location": "Federal Hall, New York",
+          "image": "fedhall",
+          "fit": "cover",
+          "alt": "Federal Hall, New York City, 1789 engraving",
+          "likes": 2130489,
+          "caption": "First day as President. No manual, no example, just me. Everything I do is now a precedent 😅 I repair to this office with an anxious heart.",
+          "comment": { "handle": "ah", "text": "Sir, I have several ideas already." },
+          "date": "APRIL 30, 1789"
+        },
+        {
+          "location": "Western Pennsylvania",
+          "image": "whiskey",
+          "fit": "cover",
+          "alt": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, during the Whiskey Rebellion",
+          "likes": 243794,
+          "caption": "Whiskey tax rebels thought I was playing. I pulled up with the militia 🫡 The laws shall be obeyed.",
+          "comment": { "handle": "lo", "text": "Farmers with a complaint get an army. Noted." },
+          "date": "OCTOBER 1794"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "farewell",
+          "fit": "contain",
+          "alt": "The Address of Gen. Washington to the People of the United States on His Declining the Presidency, 1796 newspaper",
+          "likes": 884096,
+          "caption": "Logging off after two terms ✌️ Please do not split into toxic parties. Also no situationships with Europe. I bid you an affectionate farewell.",
+          "primarySource": { "quote": "It is our true policy to steer clear of permanent alliances", "source": "Washington, 1796" },
+          "comment": { "handle": "tj", "text": "About the parties thing... it is too late." },
+          "date": "SEPTEMBER 19, 1796"
+        }
+      ]
+    },
+    {
+      "id": "tj",
+      "handle": "tj.declares",
+      "name": "Thomas Jefferson",
+      "category": "Writer, Planter, 3rd President",
+      "avatar": "tj.png",
+      "accent": "#6D1A36",
+      "bio": [
+        "Author of the Declaration ✍️",
+        "Virginia planter who enslaves people",
+        "Books, inventions, strict reading 📚"
+      ],
+      "stats": { "posts": 1743, "followers": 1826443, "following": 86 },
+      "followedBy": ["bf", "gw", "ah"],
+      "highlights": ["July 4", "Paris", "Gazette", "Strict Era"],
+      "posts": [
+        {
+          "location": "Philadelphia",
+          "repost": { "by": "bf" },
+          "image": "decl",
+          "fit": "cover",
+          "alt": "Declaration of Independence, painting by John Trumbull",
+          "likes": 1776704,
+          "caption": "Dropped the breakup letter to King George 💔 Locke walked so I could run. Congress edited my draft and I am NOT over it.",
+          "primarySource": { "quote": "all men are created equal", "source": "Declaration of Independence, 1776" },
+          "comment": { "handle": "lo", "text": "All men. Define that, please." },
+          "date": "JULY 4, 1776"
+        },
+        {
+          "location": "Paris, France",
+          "image": "christy",
+          "fit": "cover",
+          "alt": "Scene at the Signing of the Constitution of the United States, painting by Howard Chandler Christy",
+          "likes": 31787,
+          "caption": "Stuck in Paris while they write a whole Constitution. Back in January I said Shays and the farmers were not so bad 🌧️",
+          "primarySource": { "quote": "I hold it that a little rebellion now and then is a good thing", "source": "Jefferson to Madison, 1787" },
+          "comment": { "handle": "ah", "text": "Easy to say from across an ocean." },
+          "date": "SEPTEMBER 1787"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "madison",
+          "fit": "contain",
+          "alt": "Engraved portrait of James Madison",
+          "likes": 212915,
+          "caption": "Bill of Rights is officially in 🎉 My guy Madison got it done. I pray the rights of the people be secured.",
+          "comment": { "handle": "lo", "text": "Rights for which people, exactly?" },
+          "date": "DECEMBER 15, 1791"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "gazette",
+          "fit": "contain",
+          "alt": "Front page of the National Gazette newspaper, 1791",
+          "likes": 57793,
+          "caption": "Washington is staying neutral. My side has its own newspaper now 📰 Federalists, be so serious. Remember who helped us in 1778.",
+          "comment": { "handle": "ah", "text": "Your newspaper is just you in a wig." },
+          "date": "APRIL 1793"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "xyz",
+          "fit": "contain",
+          "alt": "Property Protected a la Francoise, 1798 political cartoon on the XYZ Affair",
+          "likes": 98798,
+          "caption": "XYZ drama has everyone mad at France. Then came the Alien and Sedition Acts?? I secretly wrote the Kentucky Resolutions 🙄 The states must judge.",
+          "comment": { "handle": "ah", "text": "We all know it was you." },
+          "date": "JUNE 1798"
+        },
+        {
+          "location": "Washington City",
+          "image": "banner",
+          "fit": "contain",
+          "alt": "1800 campaign banner with eagle and portrait of Thomas Jefferson",
+          "likes": 480018,
+          "caption": "Beat Adams but tied with my own running mate Burr. Make it make sense 😭 The fate of the election rests with the House.",
+          "comment": { "handle": "ah", "text": "I cannot stand you, but Burr is worse." },
+          "date": "DECEMBER 1800"
+        }
+      ]
+    },
+    {
+      "id": "ah",
+      "handle": "a.ham.federalist",
+      "name": "Alexander Hamilton",
+      "category": "Officer, Lawyer, Treasury Secretary",
+      "avatar": "ah.png",
+      "accent": "#1E4D3A",
+      "bio": [
+        "Caribbean born orphan to Treasury boss 📈",
+        "Co writer of The Federalist",
+        "I do not do short posts"
+      ],
+      "stats": { "posts": 1789, "followers": 1295017, "following": 1788 },
+      "followedBy": ["gw", "tj", "bf"],
+      "highlights": ["Yorktown", "Publius", "The Bank", "Receipts"],
+      "posts": [
+        {
+          "location": "New York",
+          "image": "vind",
+          "fit": "contain",
+          "alt": "A Full Vindication of the Measures of Congress pamphlet title page, 1774",
+          "likes": 1774,
+          "caption": "College kid dropping a whole pamphlet to defend the Continental Congress and the boycott. The Coercive Acts are NOT it 🫡 Hear me, friends to America.",
+          "comment": { "handle": "bf", "text": "Young man has range." },
+          "date": "DECEMBER 1774"
+        },
+        {
+          "location": "Yorktown, Virginia",
+          "image": "lami",
+          "fit": "cover",
+          "alt": "Siege and surrender of the British army at Yorktown, 1781",
+          "likes": 64110,
+          "caption": "Finally got my combat moment. Led the charge on Redoubt 10. Main character behavior ⚔️ I had the honor to lead the assault.",
+          "comment": { "handle": "gw", "text": "Brave. Now please stop asking me for things." },
+          "date": "OCTOBER 14, 1781"
+        },
+        {
+          "location": "New York",
+          "repost": { "by": "gw" },
+          "image": "fed",
+          "fit": "contain",
+          "alt": "The Federalist, a collection of essays, 1788 title page",
+          "likes": 152788,
+          "caption": "Articles of Confederation: no tax power, no president, total flop. The Great Compromise ate. RATIFY 📘",
+          "primarySource": { "quote": "Energy in the executive is a leading character in the definition of good government.", "source": "Federalist No. 70, 1788" },
+          "comment": { "handle": "tj", "text": "Where is the bill of rights though?" },
+          "date": "MARCH 1788"
+        },
+        {
+          "location": "New York",
+          "image": "report",
+          "fit": "contain",
+          "alt": "Reports of the Secretary of the Treasury, title page",
+          "likes": 90790,
+          "caption": "Dinner deal: the federal government takes on state debts and the capital moves to the Potomac. I understood the assignment 💰 Public credit must be preserved.",
+          "comment": { "handle": "tj", "text": "I hosted that dinner and I have regrets." },
+          "date": "JULY 1790"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "bank",
+          "fit": "cover",
+          "alt": "Print of the First Bank of the United States building",
+          "likes": 77291,
+          "caption": "Washington signed my bank 🏦 Loose reading of the Constitution supremacy. Such a bank is both necessary and proper.",
+          "comment": { "handle": "tj", "text": "Unconstitutional behavior." },
+          "date": "FEBRUARY 1791"
+        },
+        {
+          "location": "Western Pennsylvania",
+          "image": "whiskey",
+          "fit": "cover",
+          "alt": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, during the Whiskey Rebellion",
+          "likes": 43794,
+          "caption": "Farmers said no whiskey tax. We said here are about 13,000 militia 🫡 Meanwhile Jay is in London getting us a treaty.",
+          "comment": { "handle": "lo", "text": "Shays says hi. Taxes still hit us hardest." },
+          "date": "OCTOBER 1794"
+        }
+      ]
+    },
+    {
+      "id": "bf",
+      "handle": "ben.franklin.og",
+      "name": "Benjamin Franklin",
+      "category": "Printer, Scientist, Diplomat",
+      "avatar": "bf.png",
+      "accent": "#5B2A6E",
+      "bio": [
+        "Born working class, printer by trade 🖨️",
+        "Kite guy ⚡ and diplomat",
+        "Oldest one in the group chat"
+      ],
+      "stats": { "posts": 1706, "followers": 2752090, "following": 1732 },
+      "followedBy": ["gw", "ah", "tj"],
+      "highlights": ["Gazette", "London", "Paris", "Signing"],
+      "posts": [
+        {
+          "location": "Philadelphia",
+          "image": "join2",
+          "fit": "contain",
+          "alt": "Join or Die snake cartoon masthead, Massachusetts Spy, 1774",
+          "likes": 17549,
+          "caption": "Made a chopped up snake meme so the colonies would unite against France 🐍 Next stop, Albany, to pitch a union.",
+          "primarySource": { "quote": "JOIN, or DIE", "source": "Pennsylvania Gazette, 1754" },
+          "comment": { "handle": "gw", "text": "The snake is very dramatic." },
+          "date": "MAY 9, 1754"
+        },
+        {
+          "location": "London",
+          "image": "tar",
+          "fit": "contain",
+          "alt": "The Bostonians Paying the Excise-Man, or Tarring and Feathering, 1774 print",
+          "likes": 66213,
+          "caption": "Told Parliament in 1766 the Stamp Act would not work. Now Boston dumps tea, London prints this, and out come the Coercive Acts 🙃",
+          "comment": { "handle": "tj", "text": "The Coercive Acts are intolerable." },
+          "date": "1774"
+        },
+        {
+          "location": "Philadelphia",
+          "repost": { "by": "tj" },
+          "image": "decl_c",
+          "fit": "cover",
+          "alt": "Writing the Declaration of Independence, 1776",
+          "likes": 776802,
+          "caption": "Signing day ✍️ If we lose this we are all in SO much trouble. Stick together fr. We pledge our lives, fortunes and sacred honor.",
+          "comment": { "handle": "tj", "text": "Thank you for only editing a little." },
+          "date": "AUGUST 2, 1776"
+        },
+        {
+          "location": "Paris, France",
+          "image": "french",
+          "fit": "cover",
+          "alt": "Benjamin Franklin's reception at the Court of France, 1778",
+          "likes": 177826,
+          "caption": "Secured the French alliance after Saratoga. Fur hat diplomacy stays undefeated 🎩🇫🇷 His Most Christian Majesty is now our friend.",
+          "comment": { "handle": "gw", "text": "Please send ships. Immediately." },
+          "date": "FEBRUARY 6, 1778"
+        },
+        {
+          "location": "Paris, France",
+          "image": "treaty",
+          "fit": "cover",
+          "alt": "American Commissioners of the Preliminary Peace Negotiations with Great Britain, unfinished painting by Benjamin West",
+          "likes": 178393,
+          "caption": "Treaty of Paris is signed. Independence plus land to the Mississippi. We ate 🤝 May this peace long endure.",
+          "comment": { "handle": "lo", "text": "That land was ours. Nobody asked." },
+          "date": "SEPTEMBER 3, 1783"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "christy",
+          "fit": "cover",
+          "alt": "Scene at the Signing of the Constitution of the United States, painting by Howard Chandler Christy",
+          "likes": 817872,
+          "caption": "Is the Constitution perfect? No. Am I signing? Yes. That sun on Washington's chair is rising ☀️",
+          "primarySource": { "quote": "I agree to this Constitution with all its faults", "source": "Franklin, 1787" },
+          "comment": { "handle": "ah", "text": "Finally. Now help me ratify it." },
+          "date": "SEPTEMBER 17, 1787"
+        }
+      ]
+    },
+    {
+      "id": "lo",
+      "handle": "the.left.out.1776",
+      "name": "The Left Out",
+      "category": "Group account: Americans without a seat",
+      "avatar": "lo.png",
+      "accent": "#0F5C63",
+      "bio": [
+        "Native nations, Black Americans, 🪶",
+        "women and working people 🧵⚓",
+        "We were there too. Start including us."
+      ],
+      "stats": { "posts": 1763, "followers": 2500000, "following": 5 },
+      "followedBy": ["bf", "gw", "tj"],
+      "highlights": ["Homelands", "Crowds", "Ladies", "Freedom"],
+      "posts": [
+        {
+          "location": "Great Lakes region",
+          "image": "pontiac",
+          "fit": "contain",
+          "alt": "19th century engraving of Pontiac addressing a council of allied Native nations",
+          "likes": 17630,
+          "caption": "Pontiac and allied Native nations rose up against British forts. London answered with the Proclamation Line. Colonists crossed it anyway 🙄",
+          "comment": { "handle": "gw", "text": "I admit I wanted that western land." },
+          "date": "MAY TO OCTOBER 1763"
+        },
+        {
+          "location": "Boston",
+          "image": "revere",
+          "fit": "cover",
+          "alt": "The Bloody Massacre, Paul Revere's engraving of the Boston Massacre, 1770",
+          "likes": 17705,
+          "caption": "Crispus Attucks, a sailor of African and Native descent, died first in the Boston Massacre. Revere's print did not show the full story 🕯️",
+          "comment": { "handle": "bf", "text": "A print can persuade and still leave things out." },
+          "date": "MARCH 5, 1770"
+        },
+        {
+          "location": "Braintree, Massachusetts",
+          "repost": { "by": "bf" },
+          "image": "decl",
+          "fit": "cover",
+          "alt": "Declaration of Independence, painting by John Trumbull",
+          "likes": 1776331,
+          "caption": "Abigail Adams told John to think of women. Now look at this painting. Count the ladies. We will wait 👀",
+          "primarySource": { "quote": "I desire you would Remember the Ladies", "source": "Abigail Adams, 1776" },
+          "comment": { "handle": "tj", "text": "The Congress was not ready for that." },
+          "date": "MARCH 31, 1776"
+        },
+        {
+          "location": "Paris, France",
+          "image": "treaty",
+          "fit": "cover",
+          "alt": "American Commissioners of the Preliminary Peace Negotiations with Great Britain, unfinished painting by Benjamin West",
+          "likes": 17833,
+          "caption": "Britain handed over Native homelands in a treaty with zero Native people at the table. Make it make sense 😤",
+          "comment": { "handle": "bf", "text": "I cannot call that part our finest." },
+          "date": "SEPTEMBER 3, 1783"
+        },
+        {
+          "location": "Philadelphia",
+          "image": "cab",
+          "fit": "contain",
+          "alt": "Manuscript page in George Washington's handwriting",
+          "likes": 317875,
+          "caption": "No women, no Native nations, no enslaved people in this room. But enslaved people count as three fifths for power?? Be serious.",
+          "comment": { "handle": "ah", "text": "It was the price of keeping the Union." },
+          "date": "SEPTEMBER 17, 1787"
+        },
+        {
+          "location": "Saint Domingue and Maryland",
+          "image": "toussaint",
+          "fit": "contain",
+          "alt": "Equestrian print of Toussaint Louverture",
+          "likes": 179108,
+          "caption": "Enslaved people in Saint Domingue rise up, later led by Toussaint Louverture. Same month, Benjamin Banneker calls out Jefferson 🤨",
+          "primarySource": { "quote": "one universal Father hath given being to us all", "source": "Banneker to Jefferson, 1791" },
+          "comment": { "handle": "tj", "text": "I have received Mr. Banneker's letter." },
+          "date": "AUGUST 1791"
+        }
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "title": "Break from Britain, 1775 to 1776",
+      "footer": "JULY 4, 1776",
+      "cards": [
+        {
+          "account": "bf",
+          "repostedBy": "tj",
+          "location": "Philadelphia",
+          "image": "olive",
+          "fit": "contain",
+          "alt": "Olive Branch Petition manuscript, 1775",
+          "likes": 41775,
+          "caption": "Signed the Olive Branch Petition. Do I think the King will care? Be so serious. Yet we humbly try.",
+          "context": "Congress asked George III for peace after fighting began at Lexington, Concord, and Bunker Hill.",
+          "date": "JULY 1775",
+          "comments": [
+            { "handle": "tj", "text": "I still wish for reconciliation, with our rights secured." },
+            { "handle": "gw", "text": "I am outside Boston with an army, gentlemen. Decide soon." },
+            { "handle": "bf", "text": "@george.washington.irl Working on it, General. Congress moves slow.", "reply": true, "replyTo": "gw" },
+            { "handle": "lo", "text": "Some of us are weighing which side offers more freedom." }
+          ]
+        },
+        {
+          "account": "tj",
+          "repostedBy": "gw",
+          "location": "Philadelphia",
+          "image": "decl",
+          "fit": "cover",
+          "alt": "Declaration of Independence, painting by John Trumbull",
+          "likes": 1177604,
+          "caption": "It is official. We are done with him. Let facts be submitted to a candid world.",
+          "context": "Congress adopted the Declaration after cutting Jefferson's passage attacking the slave trade.",
+          "primarySource": { "quote": "all men are created equal", "source": "Declaration of Independence" },
+          "date": "JULY 4, 1776",
+          "comments": [
+            { "handle": "lo", "text": "All men? You cut the slave trade part and forgot women." },
+            { "handle": "tj", "text": "@the.left.out.1776 South Carolina and Georgia objected to that passage.", "reply": true, "replyTo": "lo" },
+            { "handle": "bf", "text": "Every writer gets edited, my friend." },
+            { "handle": "gw", "text": "I shall have it read to my troops. Morale is about to go crazy." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Building the government, 1787 to 1791",
+      "footer": "FEBRUARY 1791",
+      "cards": [
+        {
+          "account": "bf",
+          "repostedBy": "ah",
+          "location": "Philadelphia",
+          "image": "christy",
+          "fit": "cover",
+          "alt": "Scene at the Signing of the Constitution of the United States, painting by Howard Chandler Christy",
+          "likes": 617787,
+          "caption": "Four months in a hot room with the windows shut. Sirs, we cooked.",
+          "context": "The Articles passed the Northwest Ordinance but could not tax. Ratifying the Constitution split Federalists and Anti Federalists.",
+          "primarySource": { "quote": "I agree to this Constitution with all its faults", "source": "Franklin" },
+          "date": "SEPTEMBER 17, 1787",
+          "comments": [
+            { "handle": "tj", "text": "Greetings from Paris. Where is the bill of rights though?" },
+            { "handle": "ah", "text": "@tj.declares A list is not necessary. The powers are already limited.", "reply": true, "replyTo": "tj" },
+            { "handle": "tj", "text": "@a.ham.federalist The people are entitled to one. Be serious.", "reply": true, "replyTo": "ah" },
+            { "handle": "lo", "text": "Three fifths and no votes for women. Cool, cool." }
+          ]
+        },
+        {
+          "account": "gw",
+          "repostedBy": "ah",
+          "location": "Philadelphia",
+          "image": "bank",
+          "fit": "cover",
+          "alt": "Print of the First Bank of the United States building",
+          "likes": 301791,
+          "caption": "Asked my cabinet if a national bank is constitutional. The group chat is now on fire.",
+          "context": "Hamilton read the Constitution loosely and Jefferson read it strictly. This split helped form two parties.",
+          "date": "FEBRUARY 1791",
+          "comments": [
+            { "handle": "tj", "text": "That power is nowhere listed, sir. Hard pass." },
+            { "handle": "ah", "text": "@tj.declares Necessary and proper. Read the whole thing.", "reply": true, "replyTo": "tj" },
+            { "handle": "lo", "text": "Sounds great for merchants. What about farmers?" },
+            { "handle": "gw", "text": "I have heard you all. I am signing it." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parties and foreign fights, 1793 to 1801",
+      "footer": "MARCH 4, 1801",
+      "cards": [
+        {
+          "account": "gw",
+          "repostedBy": "ah",
+          "location": "Philadelphia",
+          "image": "cab",
+          "fit": "contain",
+          "alt": "Manuscript page in George Washington's handwriting",
+          "likes": 217934,
+          "caption": "Britain and France are at war. Asked my cabinet if we should stay out of it. I entreat everyone to be normal.",
+          "context": "Washington sent these questions on April 18. On April 22 he declared neutrality despite the 1778 alliance with France.",
+          "primarySource": { "quote": "friendly and impartial toward the belligerent Powers", "source": "Neutrality Proclamation" },
+          "date": "APRIL 18, 1793",
+          "comments": [
+            { "handle": "tj", "text": "France helped us. Did we forget 1778?" },
+            { "handle": "ah", "text": "@tj.declares That treaty was with a king who has since lost his head.", "reply": true, "replyTo": "tj" },
+            { "handle": "lo", "text": "Sailors still get grabbed at sea, neutral or not." },
+            { "handle": "gw", "text": "Neutral means neutral, gentlemen." }
+          ]
+        },
+        {
+          "account": "tj",
+          "repostedBy": "lo",
+          "location": "Washington City",
+          "image": "banner",
+          "fit": "contain",
+          "alt": "1800 campaign banner with eagle and portrait of Thomas Jefferson",
+          "likes": 480180,
+          "caption": "Inauguration day. The House needed 36 ballots, but we got there. Power changed parties with no war 🕊️",
+          "context": "Jefferson's Republicans beat the Federalists, who had split after Hamilton attacked Adams in print.",
+          "primarySource": { "quote": "We are all republicans, we are all federalists", "source": "First Inaugural Address" },
+          "date": "MARCH 4, 1801",
+          "comments": [
+            { "handle": "ah", "text": "I backed you over Burr. Do not make me regret it." },
+            { "handle": "tj", "text": "@a.ham.federalist Gracious as always.", "reply": true, "replyTo": "ah" },
+            { "handle": "lo", "text": "We are all... all who, exactly?" },
+            { "handle": "ah", "text": "@tj.declares Do not get comfortable.", "reply": true, "replyTo": "lo" }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    { "before": "Adams, A. (1776, March 31). ", "italic": "Letter to John Adams", "after": ". Founders Online.", "url": "https://founders.archives.gov/documents/Adams/04-01-02-0241" },
+    { "before": "Banneker, B. (1791, August 19). ", "italic": "Letter to Thomas Jefferson", "after": ". Founders Online.", "url": "https://founders.archives.gov/documents/Jefferson/01-22-02-0049" },
+    { "before": "Continental Congress. (1775, July 8). ", "italic": "Olive Branch Petition", "after": ". National Archives.", "url": "https://visit.archives.gov/whats-on/explore-exhibits/olive-branch-petition" },
+    { "before": "Continental Congress. (1776, July 4). ", "italic": "Declaration of Independence", "after": ". National Archives.", "url": "https://www.archives.gov/founding-docs/declaration-transcript" },
+    { "before": "Franklin, B. (1754, May 9). ", "italic": "Join, or die", "after": " [Woodcut]. Library of Congress.", "url": "https://www.loc.gov/item/2002695523/" },
+    { "before": "Franklin, B. (1787, September 17). ", "italic": "Speech in the Constitutional Convention", "after": ". The Founders' Constitution.", "url": "https://press-pubs.uchicago.edu/founders/documents/a7s3.html" },
+    { "before": "Hamilton, A. (1788, March 15). ", "italic": "Federalist No. 70", "after": ". The Avalon Project.", "url": "https://avalon.law.yale.edu/18th_century/fed70.asp" },
+    { "before": "Jefferson, T. (1787, January 30). ", "italic": "Letter to James Madison", "after": ". Founders Online.", "url": "https://founders.archives.gov/documents/Jefferson/01-11-02-0095" },
+    { "before": "Jefferson, T. (1801, March 4). ", "italic": "First inaugural address", "after": ". The Avalon Project.", "url": "https://avalon.law.yale.edu/19th_century/jefinau1.asp" },
+    { "before": "Newman, J. J., & Schmalbach, J. M. (2021). ", "italic": "United States history", "after": " (Advanced Placement ed.). Perfection Learning.", "url": "" },
+    { "before": "Washington, G. (1793a, April 18). ", "italic": "George Washington to the cabinet", "after": ". Founders Online.", "url": "https://founders.archives.gov/documents/Washington/05-12-02-0358" },
+    { "before": "Washington, G. (1793b, April 22). ", "italic": "Neutrality proclamation", "after": ". Founders Online.", "url": "https://founders.archives.gov/documents/Washington/05-12-02-0371" },
+    { "before": "Washington, G. (1796, September 19). ", "italic": "Farewell address", "after": ". The Avalon Project.", "url": "https://avalon.law.yale.edu/18th_century/washing.asp" }
+  ]
+}
+</script>
+
+<div id="preloader" aria-hidden="true">
+  <div class="ring-wrap"><div class="ring-avatar"><img src="assets/gw.png" alt="" width="96" height="96"></div></div>
+  <div class="load-text">loading <span id="preload-year">1754</span></div>
+</div>
+
+<nav class="rail" aria-label="Primary">
+  <button class="rail-icon" aria-label="Home" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9a1 1 0 0 0 1 1h4v-6h2v6h4a1 1 0 0 0 1-1v-9"/></svg>
+  </button>
+  <button class="rail-icon" aria-label="Search" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+  </button>
+  <button class="rail-icon" aria-label="Explore" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="m15 9-2 6-6 2 2-6 6-2z"/></svg>
+  </button>
+  <button class="rail-icon" aria-label="Reels" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3.5" width="18" height="17" rx="3"/><path d="M8 3.5 11 9M15 3.5 18 9"/></svg>
+  </button>
+  <button class="rail-icon" aria-label="Messages, 3 unread" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 4 18 8-18 8 4-8-4-8z"/></svg>
+    <span class="rail-badge">3</span>
+  </button>
+  <button class="rail-icon" aria-label="Notifications" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6c-2-2-5.3-2-7.3 0L12 6.1l-1.5-1.5c-2-2-5.3-2-7.3 0-2 2-2 5.3 0 7.3L12 20.4l8.8-8.5c2-2 2-5.3 0-7.3z"/></svg>
+  </button>
+  <button class="rail-icon" aria-label="Create" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>
+  </button>
+  <div class="rail-spacer"></div>
+  <button class="rail-icon" aria-label="Menu" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+</nav>
+
+<div class="progress-bar" aria-hidden="true"><div class="fill" id="progress-fill"></div></div>
+<div class="progress-dots" id="progress-dots" aria-label="Jump to section"></div>
+
+<button class="year-ticker" id="year-ticker" type="button" aria-label="Jump to timeline">
+  <span class="dot"></span><span id="year-num">1754</span>
+</button>
+
+<button class="share-btn" id="share-btn" type="button">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 20 18-8L3 4l0 7 12 1-12 1z"/></svg>
+  Copy link
+</button>
+
+<main class="page" id="app"></main>
+
+<div class="no-js-fallback" id="nojs"></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Post viewer">
+  <button class="lightbox-close" id="lb-close" type="button" aria-label="Close">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lb-prev" type="button" aria-label="Previous post">&#8249;</button>
+  <button class="lightbox-nav lightbox-next" id="lb-next" type="button" aria-label="Next post">&#8250;</button>
+  <div class="lightbox-inner" id="lb-inner">
+    <div class="lightbox-media" id="lb-media"></div>
+    <div class="lightbox-body" id="lb-body"></div>
+  </div>
+</div>
+
+<div class="comments-panel" id="comments-panel" role="dialog" aria-modal="true" aria-label="Comments">
+  <div class="comments-panel-inner">
+    <div class="comments-panel-head">
+      <span>Comments</span>
+      <button type="button" class="comments-close" id="comments-close" aria-label="Close comments">&times;</button>
+    </div>
+    <div class="comments-panel-body" id="comments-panel-body"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Link copied</div>
+<div class="help-card" id="help-card">
+  <h4>Keyboard shortcuts</h4>
+  <div><span>Next / previous section</span><kbd>j</kbd> / <kbd>k</kbd></div>
+  <div><span>Toggle this help</span><kbd>?</kbd></div>
+  <div><span>Close lightbox</span><kbd>Esc</kbd></div>
+  <div><span>Lightbox prev / next</span><kbd>&#8592;</kbd> / <kbd>&#8594;</kbd></div>
+</div>
+
+<script>
+// Detect no-JS fallback: if scripts fail entirely this class never gets removed.
+document.documentElement.classList.add('no-js');
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
